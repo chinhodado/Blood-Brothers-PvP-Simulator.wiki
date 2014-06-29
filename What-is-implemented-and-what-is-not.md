@@ -17,5 +17,7 @@ Not implemented yet/todo:
 - defense skills
 - debuff
 - other skillFunc, skillRange
+- warlords
+- random for one side only modes
 - better animation
 - autorun battle

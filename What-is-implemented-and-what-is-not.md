@@ -1,18 +1,21 @@
 Implemented:
 - random multihitting skills
-- buffs, including wards
+- stats buff, wards buff
 - fork/aoe
 - sweeping/aoe all
 - some protect/protect-counter skills
-- wis-based auto
+- wis-based auto and some other special auto
+- frozen, paralyze, disabled, silent, poison
 
 Not implemented yet/todo:
-- afflictions
+- blind
 - bloodclash
 - mounted familiars
 - on-death skill
 - skill probability buff (Marid)
-- some skillRanges like row-sweeping
-- defence skills
+- some skillRanges like row-sweeping, line-sweeping
+- defense skills
 - debuff
 - other skillFunc, skillRange
+- better animation
+- autorun battle

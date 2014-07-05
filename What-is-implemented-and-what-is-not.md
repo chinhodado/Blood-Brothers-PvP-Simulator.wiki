@@ -9,7 +9,6 @@ Implemented:
 - defense skills: reactive healing, survive, counter
 - active healing
 - warlords, including skill choosing for warlords
-
 - basic animation
 - autorun battle
 - random player battle data
@@ -23,5 +22,4 @@ Not implemented yet/todo:
 - some skillRanges like row-sweeping, line-sweeping
 - debuff
 - other skillFunc, skillRange
-
 - better animation

@@ -8,7 +8,9 @@ Implemented:
 - frozen, paralyze, disabled, silent, poison afflictions
 - defense skills: reactive healing, survive, counter
 - active healing
+- debuff attack
 - warlords, including skill choosing for warlords
+- mounted familiars
 - basic animation
 - autorun battle
 - random player battle data
@@ -16,10 +18,8 @@ Implemented:
 Not implemented yet/todo:
 - blind
 - bloodclash
-- mounted familiars
 - on-death skill
 - skill probability buff (Marid)
 - some skillRanges like row-sweeping, line-sweeping
-- debuff
 - other skillFunc, skillRange
 - better animation

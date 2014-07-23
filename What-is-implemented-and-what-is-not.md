@@ -1,25 +1,30 @@
 Implemented:
 - random multihitting skills
-- stats buff, wards buff
 - fork/aoe
-- sweeping/aoe all
+- sweeping/aoe all, row-based sweeping/aoe
+- drain attacks
+- random skills
 - protect/protect-counter skills
-- wis-based auto and some other special auto attack
-- frozen, paralyze, disabled, silent, poison afflictions
+- wis-based auto and most other special auto attacks
+- frozen, paralyze, disabled, silent, poison, blind afflictions
 - defense skills: reactive healing, survive, counter
 - active healing
-- debuff attack
+- stats buff, wards buff, skill probability buff, extra action buff
+- debuff attack, greatly debuff opening
+- active and reactive dispell
+- active and reactive revive
+- action-on-death buffs
+- turn order change skills
 - warlords, including skill choosing for warlords
 - mounted familiars
+- on-death skills
 - basic animation
+- fam detail dialog
 - autorun battle
 - random player battle data
+- Android and iOS proc order
 
 Not implemented yet/todo:
-- blind
 - bloodclash
-- on-death skill
-- skill probability buff (Marid)
-- some skillRanges like row-sweeping, line-sweeping
-- other skillFunc, skillRange
+- remaining skillFunc, skillRange
 - better animation

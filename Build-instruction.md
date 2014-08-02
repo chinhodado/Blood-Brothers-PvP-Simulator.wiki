@@ -1,3 +1,11 @@
+### How to compile
+
+First, install `node.js` and `tsc` (the TypeScript compiler)
+
+Then just compile:
+
+    tsc ./src/battleModel.ts --out compiled.js --removeComments --target ES5
+
 ### How to run the simulation mode locally
 
 ##### Chrome

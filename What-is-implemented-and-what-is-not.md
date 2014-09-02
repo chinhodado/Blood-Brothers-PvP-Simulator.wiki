@@ -23,8 +23,8 @@ Implemented:
 - autorun battle
 - random player battle data
 - Android and iOS proc order
+- bloodclash
 
 Not implemented yet/todo:
-- bloodclash
 - remaining skillFunc, skillRange
 - better animation

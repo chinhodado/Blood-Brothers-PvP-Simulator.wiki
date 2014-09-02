@@ -1,24 +1,8 @@
 ### How to compile
 
-### Debian/Ubuntu way
+First, install `node.js` and `tsc` (the TypeScript compiler)
 
-Easiest way would be using apt package manager.Alternate source offer recent version of Node.js PPA which is maintain by Chris Lea.
-
-optional: `sudo add-apt-repository ppa:chris-lea/node.js` 
-
-First, install node.js
-
-1. Install the package`sudo apt-get update && sudo apt-get install nodejs npm -y`
-
-2. Make a symlink for `node` command. `sudo ln -s "$(which nodejs)" /usr/bin/node`
-
-3. Verify nodejs and npm installation.
-
-Second, install `tsc` (the TypeScript compiler)
-
-4. `sudo npm install -g typescript`
-
-Go to the directory and compile source:
+Then just compile:
 
     tsc ./src/battleModel.ts --out compiled.js --removeComments --target ES5
 

@@ -1,4 +1,4 @@
-Implemented:
+Implemented: mostly everything
 - random multihitting skills
 - fork/aoe
 - sweeping/aoe all, row-based sweeping/aoe
@@ -24,6 +24,7 @@ Implemented:
 - random player battle data
 - Android and iOS proc order
 - bloodclash
+and other stuffs that I forgot to add.
 
 Not implemented yet/todo:
 - remaining skillFunc, skillRange

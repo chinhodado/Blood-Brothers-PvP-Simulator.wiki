@@ -24,6 +24,7 @@ Implemented: mostly everything
 - random player battle data
 - Android and iOS proc order
 - bloodclash
+
 and other stuffs that I forgot to add.
 
 Not implemented yet/todo:
